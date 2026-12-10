@@ -47,6 +47,20 @@ I work across the boundary between engineering leadership and hands-on delivery.
       </a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <a href="https://toys-in-the-attic.itch.io/fruitfight-gba">
+        <img width="360" alt="Fruit Fight! GBA" src="https://github.com/user-attachments/assets/4c186d2e-25ee-4b4d-90bd-c7f1c2ef125c" /><br>
+      <img src="https://img.shields.io/badge/itch.io-FruitFight%20GBA-319442?style=for-the-badge&logo=itch.io&logoColor=222222&labelColor=DE6318" alt="Play on itch.io" width="360">
+      </a>
+</td>
+    <td align="center">
+      <a href="https://toys-in-the-attic.itch.io/bramblebound-gbc-gb">
+        <img width="360" alt="Bramble Bound Game Boy Color" src="https://github.com/user-attachments/assets/54e6905c-41b6-4a98-99c0-fc6f1997babe" /><br>
+<img src="https://img.shields.io/badge/itch.io-BrambleBound%20GBC-F5CD47?style=for-the-badge&logo=itch.io&logoColor=489030&labelColor=101828" alt="Play on itch.io" width="360">
+      </a>
+    </td>
+  </tr>
 </table>
 
 ## Selected Stack
